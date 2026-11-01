@@ -1,0 +1,65 @@
+/**
+ * サイト全体のスタイル。
+ * テーマ色はアプリアイコンのももんがの毛色（茶色）に合わせている。
+ */
+
+:root {
+  --ifm-color-primary: #9a5b2a;
+  --ifm-color-primary-dark: #8b5226;
+  --ifm-color-primary-darker: #834d24;
+  --ifm-color-primary-darkest: #6c401d;
+  --ifm-color-primary-light: #a96430;
+  --ifm-color-primary-lighter: #b16832;
+  --ifm-color-primary-lightest: #c47a42;
+  --ifm-code-font-size: 95%;
+  --ifm-font-family-base: system-ui, -apple-system, 'Segoe UI', 'Hiragino Sans',
+    'Yu Gothic UI', 'Meiryo', sans-serif;
+  --ifm-line-height-base: 1.8;
+  --ifm-background-color: #fffdf9;
+  --ifm-navbar-background-color: #fffdf9;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.1);
+}
+
+[data-theme='dark'] {
+  --ifm-color-primary: #e3a46b;
+  --ifm-color-primary-dark: #dd924f;
+  --ifm-color-primary-darker: #da8a41;
+  --ifm-color-primary-darkest: #c7712a;
+  --ifm-color-primary-light: #e9b687;
+  --ifm-color-primary-lighter: #ecbe95;
+  --ifm-color-primary-lightest: #f3d5bb;
+  --ifm-background-color: #1c1917;
+  --ifm-navbar-background-color: #1c1917;
+  --docusaurus-highlighted-code-line-bg: rgba(0, 0, 0, 0.3);
+}
+
+/* キーボードのキー表記 */
+kbd {
+  font-size: 0.85em;
+}
+
+.screenshot {
+  margin: 1rem 0 var(--ifm-paragraph-margin-bottom);
+}
+
+.screenshot img {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+  box-shadow: var(--ifm-global-shadow-lw);
+}
+
+/* スクリーンショット差し替え待ちの枠 */
+.screenshot-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 160px;
+  margin: 1rem 0 var(--ifm-paragraph-margin-bottom);
+  padding: 1rem;
+  border: 2px dashed var(--ifm-color-emphasis-400);
+  border-radius: 8px;
+  color: var(--ifm-color-emphasis-700);
+  background: var(--ifm-color-emphasis-100);
+  font-size: 0.9rem;
+  text-align: center;
+}

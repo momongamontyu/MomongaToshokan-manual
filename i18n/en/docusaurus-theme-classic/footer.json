@@ -1,0 +1,34 @@
+{
+  "link.title.説明書": {
+    "message": "Manual",
+    "description": "The title of the footer links column with title=説明書 in the footer"
+  },
+  "link.title.このサイトについて": {
+    "message": "About this site",
+    "description": "The title of the footer links column with title=このサイトについて in the footer"
+  },
+  "link.item.label.はじめに": {
+    "message": "Introduction",
+    "description": "The label of footer link with label=はじめに linking to /docs/intro"
+  },
+  "link.item.label.動作環境": {
+    "message": "System requirements",
+    "description": "The label of footer link with label=動作環境 linking to /docs/requirements"
+  },
+  "link.item.label.更新履歴": {
+    "message": "Release notes",
+    "description": "The label of footer link with label=更新履歴 linking to /docs/changelog"
+  },
+  "link.item.label.サポート・お問い合わせ": {
+    "message": "Support & contact",
+    "description": "The label of footer link with label=サポート・お問い合わせ linking to /support"
+  },
+  "link.item.label.プライバシーポリシー": {
+    "message": "Privacy policy",
+    "description": "The label of footer link with label=プライバシーポリシー linking to /privacy"
+  },
+  "copyright": {
+    "message": "Momonga Toshokan © 2015 Montyu",
+    "description": "The footer copyright"
+  }
+}

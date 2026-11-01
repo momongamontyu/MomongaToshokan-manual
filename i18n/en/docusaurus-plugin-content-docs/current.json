@@ -1,0 +1,14 @@
+{
+  "version.label": {
+    "message": "Next",
+    "description": "The label for version current"
+  },
+  "sidebar.manualSidebar.category.本を探す": {
+    "message": "Finding books",
+    "description": "The label for category '本を探す' in sidebar 'manualSidebar'"
+  },
+  "sidebar.manualSidebar.category.本を読む": {
+    "message": "Reading books",
+    "description": "The label for category '本を読む' in sidebar 'manualSidebar'"
+  }
+}
