@@ -4,9 +4,14 @@ import type * as Preset from '@docusaurus/preset-classic';
 
 // This runs in Node.js - Don't use client-side code here (browser APIs, JSX...)
 
+// タブの題名などに出るサイト名は翻訳ファイルで変えられないので、ここで言語ごとに切り替える。
+const isEn = process.env.DOCUSAURUS_CURRENT_LOCALE === 'en';
+
 const config: Config = {
-  title: 'ももんが図書館',
-  tagline: '読みたい本をさっと探して、ぱっと読める漫画ビューア',
+  title: isEn ? 'Momonga Toshokan' : 'ももんが図書館',
+  tagline: isEn
+    ? 'A comic viewer to quickly find and read the book you want'
+    : '読みたい本をさっと探して、ぱっと読める漫画ビューア',
   favicon: 'img/favicon.ico',
 
   future: {

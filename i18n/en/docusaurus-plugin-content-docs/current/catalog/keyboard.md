@@ -1,0 +1,41 @@
+---
+title: Keyboard controls
+sidebar_position: 5
+---
+
+# Keyboard controls on the Catalog screen
+
+You can use the Catalog screen with just the keyboard.
+
+| Key | What it does |
+|---|---|
+| <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> | Moves the focus frame in the list (book details don't open). In the side panel, <kbd>↑</kbd> <kbd>↓</kbd> move between rows. |
+| <kbd>Enter</kbd> | Selects the book with the focus frame. If it's already selected, starts reading it. |
+| <kbd>Space</kbd> | Adds the book with the focus frame to the multiple selection, or removes it. |
+| <kbd>Tab</kbd> | Moves between the side panel and the book list. |
+| <kbd>Backspace</kbd> | Leaves a box. In Folder view, goes up one folder. |
+| <kbd>PageUp</kbd> <kbd>PageDown</kbd> <kbd>Home</kbd> <kbd>End</kbd> | Scrolls the list. |
+| <kbd>Ctrl</kbd>+<kbd>F</kbd> | Moves to the search box (mode: "Search"). |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> | Moves to the search box (mode: "Filter search"). |
+| <kbd>F3</kbd> / <kbd>Shift</kbd>+<kbd>F3</kbd> | Moves to the next / previous match. |
+| <kbd>Esc</kbd> | Closes what's open, in this order: dialog → filter panel → selection. |
+| <kbd>F1</kbd> | Shows detailed information about the selected book. "Copy all" copies it. |
+| <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> | Copies the file location of the selected books as text. |
+
+In the search box, <kbd>Enter</kbd>, <kbd>Tab</kbd>, and <kbd>Esc</kbd> take you back to the list (<kbd>Esc</kbd> does not clear the search words either).
+
+## Copying to File Explorer
+
+When "Explorer integration" is turned on in [Settings](../settings.md#advanced), you can also use these keys.
+
+| Key | What it does |
+|---|---|
+| <kbd>Ctrl</kbd>+<kbd>C</kbd> | Copies the files of the selected books. You can paste them in File Explorer. |
+| <kbd>Ctrl</kbd>+<kbd>X</kbd> | Cuts the files of the selected books. When you paste them in File Explorer, the files are moved. |
+
+If no book is selected while a reading list is shown, all the books in that list are used.
+
+:::caution
+If you cut with <kbd>Ctrl</kbd>+<kbd>X</kbd> and paste, the files are moved out of the shelf folder.
+Moved files are shown as "Not on this shelf" on the original shelf.
+:::
