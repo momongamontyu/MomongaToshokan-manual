@@ -20,6 +20,7 @@ sidebar_position: 5
 | <kbd>F3</kbd> / <kbd>Shift</kbd>＋<kbd>F3</kbd> | 次 / 前の見つかった本に移ります。 |
 | <kbd>Esc</kbd> | 開いている画面を閉じます。ダイアログ → 絞込みの欄 → 選択 の順に閉じます。 |
 | <kbd>F1</kbd> | 選んでいる本の詳しい情報を表示します。「全部写す」でコピーできます。 |
+| <kbd>F5</kbd> | この本棚の表紙の画像（サムネイル）をまとめて作っておきます（[サムネイルを先に作っておく](../shelves.md#thumbnails)）。 |
 | <kbd>Ctrl</kbd>＋<kbd>Shift</kbd>＋<kbd>C</kbd> | 選んでいる本のファイルの場所を、文字としてコピーします。 |
 
 検索欄にいるときは、<kbd>Enter</kbd> <kbd>Tab</kbd> <kbd>Esc</kbd> で一覧に戻ります（<kbd>Esc</kbd> でも検索の言葉は消えません）。

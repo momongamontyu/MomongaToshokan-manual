@@ -96,3 +96,15 @@ Click "**Add shelf group**" at the bottom of the list. A "New group" is created 
 |---|---|
 | Name | Changes the name of the group. |
 | Delete group | Deletes the group. You can choose to move its shelves to another group or remove them together. |
+
+## Make thumbnails in advance {/* #thumbnails */}
+
+Cover images (thumbnails) are usually made when covers appear in the list.
+Press <kbd>F5</kbd> to make all the missing ones in advance.
+
+| Where you press it | What it covers |
+|---|---|
+| Shelves screen | All connected shelves (offline shelves are skipped) |
+| [Catalog screen](./catalog/keyboard.md) | The open shelf |
+
+Once they are made, you can browse the list and reading lists with covers even when the shelf is "Offline", for example after you unplug an external drive or NAS.

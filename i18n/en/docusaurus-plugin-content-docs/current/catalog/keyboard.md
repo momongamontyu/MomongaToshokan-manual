@@ -20,6 +20,7 @@ You can use the Catalog screen with just the keyboard.
 | <kbd>F3</kbd> / <kbd>Shift</kbd>+<kbd>F3</kbd> | Moves to the next / previous match. |
 | <kbd>Esc</kbd> | Closes what's open, in this order: dialog → filter panel → selection. |
 | <kbd>F1</kbd> | Shows detailed information about the selected book. "Copy all" copies it. |
+| <kbd>F5</kbd> | Makes the cover images (thumbnails) for this shelf in advance (see [Make thumbnails in advance](../shelves.md#thumbnails)). |
 | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> | Copies the file location of the selected books as text. |
 
 In the search box, <kbd>Enter</kbd>, <kbd>Tab</kbd>, and <kbd>Esc</kbd> take you back to the list (<kbd>Esc</kbd> does not clear the search words either).

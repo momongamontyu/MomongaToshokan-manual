@@ -76,5 +76,5 @@ None of it is sent over the internet.
 
 :::tip
 Type `%APPDATA%` or `%LOCALAPPDATA%` into the address bar of File Explorer to open that location.
-It's fine to delete the cover image folder (the images are made again when needed).
+It's fine to delete the cover image folder (the images are made again when needed, or you can [make them all at once](./shelves.md#thumbnails) with <kbd>F5</kbd>).
 :::

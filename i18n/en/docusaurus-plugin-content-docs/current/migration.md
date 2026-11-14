@@ -17,7 +17,7 @@ You don't need to do anything special.
 
 ## What is not carried over
 
-- Cover images (thumbnails): They are made again in a new format. The first time you open a shelf, it takes a little while.
+- Cover images (thumbnails): They are made again in a new format. The first time you open a shelf, it takes a little while. You can [make them all at once](./shelves.md#thumbnails) by pressing <kbd>F5</kbd> on the Shelves screen.
 
 ## Your old data stays as it is
 
