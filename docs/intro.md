@@ -33,7 +33,7 @@ slug: /intro
 |---|---|
 | 書庫ファイル | zip / cbz / epub（画像の本のみ） |
 | PDF | pdf |
-| RAR 書庫 | rar / cbr（[追加の準備](./faq.md#rar)が必要です） |
+| RAR 書庫 | rar / cbr |
 | 画像フォルダ | 画像が入ったフォルダを、そのまま1冊の本として扱えます |
 | 画像の形式 | JPEG / PNG / WebP / AVIF |
 

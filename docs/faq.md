@@ -7,30 +7,31 @@ title: 困ったとき
 
 ## rar / cbr の本が読めない {/* #rar */}
 
-rar / cbr 形式の本を読むには、RAR の展開に使う **UnRAR.dll（64bit 版）** が別に必要です。
-ももんが図書館には入っていません。
+rar / cbr 形式の本は、ももんが図書館に入っている **UnRAR.dll** で読みます。
+ふつうは準備は要りません。
 
-まず、[設定](./settings.md#advanced)の「詳細」→「rar / cbr 対応」を見てください。
-「利用可」と表示されていれば、準備は済んでいます。
+読めないときは、まず[設定](./settings.md#advanced)の「詳細」→「rar / cbr 対応」を見てください。
 
-### UnRAR.dll を用意する
+### 「利用不可」と表示される場合
 
-UnRAR.dll は、WinRAR の開発元の RARLAB が、WinRAR とは別に配布しています。
+UnRAR.dll（`UnRAR64.dll`）が、ももんが図書館の実行ファイル（`momonga-app.exe`）と同じフォルダにありません。
 
-1. RARLAB の「Extras」のページ（[https://www.rarlab.com/rar_add.htm](https://www.rarlab.com/rar_add.htm)）から「**UnRAR.dll**」をダウンロードします。
-2. ダウンロードしたファイルを実行して、好きな場所に展開します。
-3. 展開したフォルダの中の `x64` フォルダにある `UnRAR64.dll` を、ももんが図書館の実行ファイル（`momonga-app.exe`）と同じフォルダに置きます。
-4. ももんが図書館を起動し直します。
+- **インストーラで入れた場合**：ももんが図書館をインストールし直してください。
+- **インストーラを使わずに置いた場合**：`momonga-app.exe` を別の場所へ移したときは、
+  `UnRAR64.dll` と `UnRAR-license.txt` も一緒に移してください。
 
-### 上級者向け：System32 に置く場合
+`C:\Windows\System32` など、ほかの場所に置いた UnRAR.dll は使いません。
 
-ももんが図書館は、`unrar64.dll` を次の順に探します。
+### 「利用可」と表示される場合
 
-1. 実行ファイル（`momonga-app.exe`）と同じフォルダ
-2. `C:\Windows\System32\unrar64.dll`
+本のファイルが壊れているか、書庫の中に画像が入っていない可能性があります。
+「画像ページがありません(中身: .rar 6件)」のように表示されるときは、
+書庫の中にさらに書庫が入っています。中の書庫を取り出してから読んでください。
 
-ほかのアプリのために、すでに `C:\Windows\System32\unrar64.dll` を置いている場合は、そのまま使えます。
-新しく System32 に置くこともできますが、管理者の権限が必要です。
+:::note UnRAR.dll について
+UnRAR.dll は、WinRAR の開発元の RARLAB が配布しているフリーウェアです。
+ライセンスは、実行ファイルと同じフォルダの `UnRAR-license.txt` にあります。
+:::
 
 ## 「破損」と表示される本がある
 

@@ -7,30 +7,31 @@ title: Troubleshooting
 
 ## I can't read rar / cbr books {/* #rar */}
 
-To read books in rar / cbr format, you need **UnRAR.dll (64-bit)**, which is used to extract RAR archives.
-It is not included with Momonga Toshokan.
+Books in rar / cbr format are read with **UnRAR.dll**, which comes with Momonga Toshokan.
+Usually, no setup is needed.
 
-First, look at "Advanced" → "RAR / CBR support" in [Settings](./settings.md#advanced).
-If it says "Available", you're all set.
+If you can't read them, first look at "Advanced" → "RAR / CBR support" in [Settings](./settings.md#advanced).
 
-### Getting UnRAR.dll
+### If it says "Unavailable"
 
-UnRAR.dll is distributed by RARLAB, the developer of WinRAR, separately from WinRAR.
+UnRAR.dll (`UnRAR64.dll`) is not in the same folder as the Momonga Toshokan program (`momonga-app.exe`).
 
-1. Download "**UnRAR.dll**" from RARLAB's "Extras" page ([https://www.rarlab.com/rar_add.htm](https://www.rarlab.com/rar_add.htm)).
-2. Run the downloaded file and extract it to any location.
-3. Put `UnRAR64.dll` from the `x64` folder in the extracted folder into the same folder as the Momonga Toshokan program (`momonga-app.exe`).
-4. Restart Momonga Toshokan.
+- **If you installed it with the installer**: Reinstall Momonga Toshokan.
+- **If you placed it without the installer**: When you move `momonga-app.exe` somewhere else,
+  move `UnRAR64.dll` and `UnRAR-license.txt` along with it.
 
-### Advanced: Putting it in System32
+UnRAR.dll placed anywhere else, such as `C:\Windows\System32`, is not used.
 
-Momonga Toshokan looks for `unrar64.dll` in this order.
+### If it says "Available"
 
-1. The same folder as the program (`momonga-app.exe`)
-2. `C:\Windows\System32\unrar64.dll`
+The book file may be damaged, or the archive may have no images in it.
+If you see a message like "No image pages (contains .rar ×6)",
+the archive contains other archives. Extract the inner archives and read them instead.
 
-If you already have `C:\Windows\System32\unrar64.dll` for another app, it works as it is.
-You can also put a new one in System32, but you need administrator rights.
+:::note About UnRAR.dll
+UnRAR.dll is freeware distributed by RARLAB, the developer of WinRAR.
+Its license is in `UnRAR-license.txt`, in the same folder as the program.
+:::
 
 ## Some books are shown as "Broken"
 

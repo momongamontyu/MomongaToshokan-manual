@@ -33,7 +33,7 @@ Information such as ratings and bookmarks is saved separately, in the app's own 
 |---|---|
 | Archive files | zip / cbz / epub (image-only books) |
 | PDF | pdf |
-| RAR archives | rar / cbr ([extra setup](./faq.md#rar) needed) |
+| RAR archives | rar / cbr |
 | Image folders | A folder of images can be treated as one book |
 | Image formats | JPEG / PNG / WebP / AVIF |
 
