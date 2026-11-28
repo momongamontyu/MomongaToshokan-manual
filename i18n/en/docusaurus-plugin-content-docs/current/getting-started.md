@@ -14,8 +14,8 @@ When you start the app, the **Shelves screen** opens first.
 
 <Screenshot id="shelves-empty" alt="The Shelves screen at first launch" />
 
-Click "**+ Add shelf**" and choose the folder that contains your comic files.
-You can also add a folder by dragging and dropping it from File Explorer onto this screen.
+In File Explorer, **drag and drop** the folder that contains your comic files onto this screen.
+You can drop it anywhere on the screen.
 
 Your shelves are sorted automatically into "**Local**" (drives in this PC) and
 "**Network**" (a NAS or shared folders), depending on where they are ([Local and network](./shelves.md#local-network)).

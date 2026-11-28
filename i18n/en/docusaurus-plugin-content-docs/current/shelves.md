@@ -15,7 +15,7 @@ Here you can add and arrange shelves.
 - **Top left**: The total number of books on all your shelves
 - **"Settings" at the top right**: Opens the [Settings](./settings.md)
 - **Continue reading**: The book you were reading last
-- **+ Add shelf**: At the right end of the "Continue reading" row
+- **Drop a folder**: At the right end of the "Continue reading" row. A reminder of how to add a shelf
 - **Local / Network**: Shelves are sorted into these two automatically, by where they are
 - **Shelves**: A tile for each shelf
 
@@ -54,8 +54,14 @@ Depending on the state of the shelf, you may see one of the following.
 
 ### Add a shelf
 
-Click "**+ Add shelf**" at the right end of the "Continue reading" row, and choose a folder.
-You can also add one by dragging a **folder** from File Explorer anywhere onto this screen.
+Drag a **folder** from File Explorer and drop it anywhere on this screen.
+If you drop several folders at once, they are all added.
+
+:::note[Shelves are added only by drag and drop]
+Adding a shelf doesn't use a folder picker.
+In the folder picker, the list of network locations is often slow to appear,
+and shared folders on your own PC often don't show up.
+:::
 
 A new shelf goes into "Local" or "Network" automatically, depending on where the folder is ([Local and network](#local-network)).
 
@@ -77,7 +83,7 @@ Changes take effect right away.
 
 | Item | Details |
 |---|---|
-| Location | Shows the shelf's folder, and whether it is a local or a network shelf. "Change folder" lets you choose the folder again (you can't change a local shelf into a network shelf, or the other way around). |
+| Location | Shows the shelf's folder, and whether it is a local or a network shelf. "Change folder" lets you choose the folder again. Use it when you moved or renamed the folder and the shelf can no longer be found (you can't change a local shelf into a network shelf, or the other way around). |
 | Name | Changes the name of the shelf. |
 | Use folder names as authors | Turn this on if you keep your books in folders named after each author. The folder name is used as the author name. |
 | Treat image folders as books | Also lists uncompressed folders of images as books. |
