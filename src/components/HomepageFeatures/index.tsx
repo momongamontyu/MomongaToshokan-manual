@@ -14,7 +14,7 @@ const FeatureList: FeatureItem[] = [
     title: <Translate id="feature.shelves.title">本棚で整理</Translate>,
     description: (
       <Translate id="feature.shelves.description">
-        フォルダを「本棚」として登録して、本棚グループでまとめて管理できます。
+        フォルダを「本棚」として登録して管理できます。クラウド同期で、何台かのパソコンの読書の記録をそろえられます。
       </Translate>
     ),
   },

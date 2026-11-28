@@ -54,7 +54,7 @@ The mark is saved for each book, so it stays the next time you open it.
 
 In the page list, right-click the page picture and choose "Toggle single-page mark".
 
-:::tip To show the cover as a single page
+:::tip[To show the cover as a single page]
 You can also always show the cover as a single page with "Single-page cover" in [Settings](../settings.md#viewer).
 :::
 

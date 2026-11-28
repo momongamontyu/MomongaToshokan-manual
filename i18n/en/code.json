@@ -18,7 +18,7 @@
     "message": "Organize with shelves"
   },
   "feature.shelves.description": {
-    "message": "Register folders as \"shelves\" and group them with shelf groups."
+    "message": "Register folders as \"shelves\". With cloud sync, your reading records stay the same on all your PCs."
   },
   "feature.guess.title": {
     "message": "Sorted from file names"

@@ -88,5 +88,31 @@ An area set to "None" passes the click on to the next area.
 |---|---|---|
 | RAR / CBR support | Shows whether rar archives can be read ([If you can't read rar / cbr books](./faq.md#rar)). | |
 | Explorer integration | Enables "Show in Explorer" in the book details, and copying or cutting with <kbd>Ctrl</kbd>+<kbd>C</kbd> / <kbd>Ctrl</kbd>+<kbd>X</kbd>. | Off |
+| Cloud sync | Keeps your reading records the same on several PCs, using OneDrive ([Cloud sync](#sync)). | Off |
 | Write log to file | Records what the app does in a file. Used to investigate problems. Takes effect the next time you start the app. | Off |
 | Window position | Shows the window positions of the Library and the Viewer. | |
+
+## Cloud sync {/* #sync */}
+
+If you use Momonga Toshokan on more than one PC, this keeps your reading records the same on all of them.
+It uses OneDrive, so **sign in to OneDrive with the same Microsoft account on each PC**,
+then turn on "Cloud sync" under "Advanced". You turn it on or off separately on each PC.
+
+Roughly, this is what is synced.
+
+| Synced | Not synced |
+|---|---|
+| Records for each book (reading progress, ratings, labels, bookmarks, cover settings, and so on) | The book files themselves |
+| [Network shelves](./shelves.md#local-network) and their reading lists | Local shelves and their reading lists |
+| [Continue reading](./shelves.md#resume-other-pc) | The order of shelves and which sections are collapsed |
+| Most display and control settings | The "Advanced" settings and window positions |
+
+- Syncing happens automatically: when the app starts, when you close a book, and every so often.
+- Changes on another PC take as long to arrive as OneDrive takes to sync them.
+- The sync files are kept in the `MomongaToshokanSync` folder in your OneDrive. Don't touch the files inside it.
+- Keep Momonga Toshokan at the same version on the PCs you sync.
+
+:::note[Removing a network shelf]
+If Cloud sync is on and you remove a network shelf, it is also removed from the list on your other PCs.
+Removing a local shelf only affects that PC.
+:::

@@ -43,6 +43,6 @@ You can combine rating, status, and label to narrow down books.
 While a filter is on, the funnel button turns orange.
 To stop filtering, click "**Clear**".
 
-:::tip When no books are shown
+:::tip[When no books are shown]
 If search or filter finds no books, "Clear search" and "Clear filter" buttons appear in the list.
 :::

@@ -10,7 +10,7 @@ title: 動作環境
 | OS | Windows 10 / Windows 11（64bit） |
 | 必要なもの | Microsoft Edge WebView2 ランタイム |
 
-:::tip WebView2 ランタイムについて
+:::tip[WebView2 ランタイムについて]
 WebView2 ランタイムは、Windows 11 には最初から入っています。
 Windows 10 でも、多くの場合は Windows Update などですでに入っています。
 :::

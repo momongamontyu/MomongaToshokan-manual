@@ -12,7 +12,7 @@ You can also read a file that isn't on any shelf, using just the Viewer.
 - In File Explorer, **drag and drop** the book file onto the Momonga Toshokan icon (`momonga-app.exe` or its shortcut).
 - Right-click the book file, choose "**Open with**", and pick Momonga Toshokan.
 
-:::tip To always open files with Momonga Toshokan
+:::tip[To always open files with Momonga Toshokan]
 To open zip files and the like in Momonga Toshokan when you double-click them, use Windows' "Open with" → "Choose another app", pick Momonga Toshokan, and select "Always use this app".
 :::
 

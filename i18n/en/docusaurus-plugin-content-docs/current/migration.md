@@ -10,10 +10,16 @@ You don't need to do anything special.
 
 ## What is carried over
 
-- Shelves and shelf groups, and the view state of each shelf
+- Shelves, and the view state of each shelf
 - Information for each book (bookmarks, rating, label, binding direction, cover setting, times opened, last read date, date added)
-- History
+- The last book you read on each shelf (used for [Continue reading](./shelves.md#resume))
 - Settings
+
+:::info[About shelf groups]
+The new Momonga Toshokan has no shelf groups.
+Shelves are sorted automatically into "Local" and "Network" by where they are ([Local and network](./shelves.md#local-network)).
+The order of your shelves in the old version is kept, following the order of the groups.
+:::
 
 ## What is not carried over
 
@@ -36,7 +42,7 @@ You can't redo the move from within the app.
 If you really need to, quit Momonga Toshokan, move the following file somewhere else, and start the app again.
 
 ```text
-%APPDATA%\MomongaToshokan2\library.sqlite
+%LOCALAPPDATA%\MomongaToshokan2\library.sqlite
 ```
 
 :::caution

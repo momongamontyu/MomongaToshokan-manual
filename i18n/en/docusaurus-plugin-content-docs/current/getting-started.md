@@ -15,9 +15,12 @@ When you start the app, the **Shelves screen** opens first.
 <Screenshot id="shelves-empty" alt="The Shelves screen at first launch" />
 
 Click "**+ Add shelf**" and choose the folder that contains your comic files.
-You can also add a folder by dragging and dropping it from File Explorer.
+You can also add a folder by dragging and dropping it from File Explorer onto this screen.
 
-:::info What is a "shelf"?
+Your shelves are sorted automatically into "**Local**" (drives in this PC) and
+"**Network**" (a NAS or shared folders), depending on where they are ([Local and network](./shelves.md#local-network)).
+
+:::info[What is a "shelf"?]
 A shelf is an "entrance" to a folder that contains your comic files.
 Adding a shelf does not move or copy any files.
 :::
@@ -40,6 +43,11 @@ Click the "**Read**" button or double-click the book to open the Viewer and star
 
 Click "**Back to Catalog**" at the top left of the Viewer, or press <kbd>Esc</kbd>, to go back to the Library.
 Your reading position is saved automatically, so next time you can pick up where you left off.
+
+## If you use more than one PC
+
+Turn on "**Cloud sync**" under "Advanced" in [Settings](./settings.md#sync) to keep your reading records
+(reading progress, ratings, bookmarks, and so on) and network shelves the same on your PCs, through OneDrive.
 
 ## If you used the earlier version
 

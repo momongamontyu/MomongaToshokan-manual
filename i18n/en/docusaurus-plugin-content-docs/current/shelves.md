@@ -6,7 +6,7 @@ title: Shelves screen
 # Shelves screen
 
 This is the first screen you see when you start the app.
-Here you can add and arrange shelves, and organize them into shelf groups.
+Here you can add and arrange shelves.
 
 <Screenshot id="shelves-main" alt="The Shelves screen" />
 
@@ -15,18 +15,27 @@ Here you can add and arrange shelves, and organize them into shelf groups.
 - **Top left**: The total number of books on all your shelves
 - **"Settings" at the top right**: Opens the [Settings](./settings.md)
 - **Continue reading**: The book you were reading last
-- **Shelf groups**: "Racks" that hold several shelves
+- **+ Add shelf**: At the right end of the "Continue reading" row
+- **Local / Network**: Shelves are sorted into these two automatically, by where they are
 - **Shelves**: A tile for each shelf
 
-## Continue reading
+## Continue reading {/* #resume */}
 
-Shows the last book you were reading, from all your shelves.
+Shows the last book you were reading on this PC, from all your shelves.
 It shows the cover, title, and author, and how far you have read if you are partway through.
 
 - **Click the frame**: Opens that shelf and lets you continue reading the book right away.
 - **Click the shelf name button**: Opens that shelf with the book selected (the book is not opened).
 
 You can't click it if the book file can't be found.
+
+### Continue reading from your other PCs {/* #resume-other-pc */}
+
+When [Cloud sync](./settings.md#sync) is on, the last book you were reading on another PC is shown too.
+It says which PC it was, as in "Continue reading (PC name)".
+
+- If the last book on the other PC was on a **local shelf** of that PC, it is shown dimmed and you can't click it (it can't be opened from this PC).
+- If both point to the same book on the same shelf, only the one you read more recently is shown.
 
 ## Shelves
 
@@ -45,8 +54,10 @@ Depending on the state of the shelf, you may see one of the following.
 
 ### Add a shelf
 
-Click "**+ Add shelf**" at the end of a shelf group, and choose a folder.
-You can also add one by dragging a **folder** from File Explorer onto a shelf group.
+Click "**+ Add shelf**" at the right end of the "Continue reading" row, and choose a folder.
+You can also add one by dragging a **folder** from File Explorer anywhere onto this screen.
+
+A new shelf goes into "Local" or "Network" automatically, depending on where the folder is ([Local and network](#local-network)).
 
 ### Open a shelf
 
@@ -55,7 +66,7 @@ Click a shelf tile to open the [Catalog screen](./catalog/index.md).
 ### Rearrange shelves
 
 **Press and hold a shelf, then drag it** to change the order.
-You can also move it to another shelf group.
+You can only rearrange shelves within "Local" or within "Network".
 
 ### Change shelf settings
 
@@ -66,36 +77,35 @@ Changes take effect right away.
 
 | Item | Details |
 |---|---|
+| Location | Shows the shelf's folder, and whether it is a local or a network shelf. "Change folder" lets you choose the folder again (you can't change a local shelf into a network shelf, or the other way around). |
 | Name | Changes the name of the shelf. |
 | Use folder names as authors | Turn this on if you keep your books in folders named after each author. The folder name is used as the author name. |
 | Treat image folders as books | Also lists uncompressed folders of images as books. |
 | Remove from list | Removes the shelf from the app. |
 
-:::note Removing a shelf is safe
+:::note[Removing a shelf is safe]
 "Remove from list" only removes the shelf from the app.
 Your book files are not touched, and information such as ratings and bookmarks is kept too.
 If you add the same folder again, everything comes back.
+
+However, if Cloud sync is on and you remove a network shelf, it is also removed from the list on your other PCs.
 :::
 
-## Shelf groups
+## Local and network {/* #local-network */}
 
-A shelf group is a "rack" that holds several shelves.
-If you divide them, for example into "Comics" and "Doujinshi", they stay easy to find even as you add more shelves.
+Shelves are sorted into these two automatically, by where they are. You can't make your own groups.
 
-- **Triangle on the left**: Collapses or expands the group.
-- **Gear**: Opens the group settings.
-- **Drag an empty part of the heading**: Rearranges the groups.
-
-### Add a group
-
-Click "**Add shelf group**" at the bottom of the list. A "New group" is created and its settings open.
-
-### Group settings
-
-| Item | Details |
+| Section | Where the folder is |
 |---|---|
-| Name | Changes the name of the group. |
-| Delete group | Deletes the group. You can choose to move its shelves to another group or remove them together. |
+| Local | A drive in this PC, or an external drive |
+| Network | A shared folder on a NAS or another PC (a location like `\\PC-name\share`) |
+
+- Use the **triangle on the left** of a heading to collapse or expand that section.
+- A section with no shelves is not shown.
+- A folder mapped to a network drive (such as `Z:`) becomes a network shelf.
+
+With [Cloud sync](./settings.md#sync), **only network shelves** reach your other PCs.
+Local shelves can't be opened from other PCs, so they are not synced.
 
 ## Make thumbnails in advance {/* #thumbnails */}
 

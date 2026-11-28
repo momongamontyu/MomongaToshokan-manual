@@ -28,7 +28,7 @@ The book file may be damaged, or the archive may have no images in it.
 If you see a message like "No image pages (contains .rar ×6)",
 the archive contains other archives. Extract the inner archives and read them instead.
 
-:::note About UnRAR.dll
+:::note[About UnRAR.dll]
 UnRAR.dll is freeware distributed by RARLAB, the developer of WinRAR.
 Its license is in `UnRAR-license.txt`, in the same folder as the program.
 :::
@@ -53,6 +53,36 @@ However, a file is treated as a different book in cases like these.
 - When its contents change, for example because you recompressed it
 - When the file's modified date changes because of how it was copied
 
+## Cloud sync {/* #sync */}
+
+### I can't turn on "Cloud sync"
+
+If it says "Unavailable because OneDrive was not found", OneDrive is not set up on that PC.
+Sign in to OneDrive, then start Momonga Toshokan again.
+
+### It says "The last sync failed"
+
+The reason is shown in the description of "Cloud sync".
+If the reason mentions the "format version" (形式版), your PCs have different versions of Momonga Toshokan.
+Follow the message and update Momonga Toshokan on the PC with the older version.
+
+### Shelves from my other PC don't show up
+
+**Only network shelves** reach your other PCs ([Local and network](./shelves.md#local-network)).
+Local shelves belong to that PC only.
+If you keep the same book files on both PCs, add a shelf on each PC, and the book records such as ratings and bookmarks will match.
+
+### "Continue reading" is dimmed and I can't click it
+
+The last book you were reading on the other PC is on a **local shelf** of that PC.
+It can't be opened from this PC, so only which book it was is shown ([Continue reading from your other PCs](./shelves.md#resume-other-pc)).
+
+### I tried to change a shelf's folder and was told to add the shelf again
+
+You can't move a local shelf to a network location (or the other way around).
+Add a new shelf at the new location, then remove the old one from the list.
+Book records such as ratings and bookmarks are kept.
+
 ## I changed the language, but nothing changed
 
 The language setting takes effect **the next time you start the app**. Quit the app and start it again.
@@ -67,15 +97,17 @@ If you try to start a second one, the window that's already open comes to the fr
 
 All of Momonga Toshokan's data is saved in the following places on your PC.
 None of it is sent over the internet.
+However, when [Cloud sync](./settings.md#sync) is on, files for syncing are placed in your OneDrive.
 
 | Data | Location |
 |---|---|
-| Shelves, book information, and settings | `%APPDATA%\MomongaToshokan2\library.sqlite` |
+| Shelves, book information, and settings | `%LOCALAPPDATA%\MomongaToshokan2\library.sqlite` |
 | Cover images (thumbnails) | `%LOCALAPPDATA%\MomongaToshokan2\Thumbnails\` |
 | Saved copies of shelf lists | `%LOCALAPPDATA%\MomongaToshokan2\ShelfCache\` |
 | Logs (only when turned on in Settings) | `%LOCALAPPDATA%\MomongaToshokan2\Logs\` |
+| Sync files (only when Cloud sync is on) | `%OneDrive%\MomongaToshokanSync\` |
 
 :::tip
-Type `%APPDATA%` or `%LOCALAPPDATA%` into the address bar of File Explorer to open that location.
+Type `%LOCALAPPDATA%` or `%OneDrive%` into the address bar of File Explorer to open that location.
 It's fine to delete the cover image folder (the images are made again when needed, or you can [make them all at once](./shelves.md#thumbnails) with <kbd>F5</kbd>).
 :::
