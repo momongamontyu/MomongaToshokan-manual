@@ -87,7 +87,7 @@ An area set to "None" passes the click on to the next area.
 | Item | Details | Default |
 |---|---|---|
 | RAR / CBR support | Shows whether rar archives can be read ([If you can't read rar / cbr books](./faq.md#rar)). | |
-| Explorer integration | Enables "Show in Explorer" in the book details, and copying or cutting with <kbd>Ctrl</kbd>+<kbd>C</kbd> / <kbd>Ctrl</kbd>+<kbd>X</kbd>. | Off |
+| Explorer integration | Enables "Show in Explorer" in the book details, and copying or cutting to File Explorer with <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd> / <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd>. | Off |
 | Cloud sync | Keeps your reading records the same on several PCs, using OneDrive ([Cloud sync](#sync)). | Off |
 | Write log to file | Records what the app does in a file. Used to investigate problems. Takes effect the next time you start the app. | Off |
 | Window position | Shows the window positions of the Library and the Viewer. | |

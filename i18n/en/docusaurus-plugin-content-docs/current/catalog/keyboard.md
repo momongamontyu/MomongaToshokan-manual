@@ -21,6 +21,9 @@ You can use the Catalog screen with just the keyboard.
 | <kbd>Esc</kbd> | Closes what's open, in this order: dialog → filter panel → selection. |
 | <kbd>F1</kbd> | Shows detailed information about the selected book. "Copy all" copies it. |
 | <kbd>F5</kbd> | Makes the cover images (thumbnails) for this shelf in advance (see [Make thumbnails in advance](../shelves.md#thumbnails)). |
+| <kbd>Ctrl</kbd>+<kbd>C</kbd> | Copies the selected books. You can paste them into a reading list (see [Copy or move between reading lists](./selections.md#clipboard)). |
+| <kbd>Ctrl</kbd>+<kbd>X</kbd> | Inside a reading list, cuts the selected books. Pasting them into another reading list moves them. |
+| <kbd>Ctrl</kbd>+<kbd>V</kbd> | Pastes the copied or cut books into the open reading list. |
 | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> | Copies the file location of the selected books as text. |
 
 In the search box, <kbd>Enter</kbd>, <kbd>Tab</kbd>, and <kbd>Esc</kbd> take you back to the list (<kbd>Esc</kbd> does not clear the search words either).
@@ -31,12 +34,12 @@ When "Explorer integration" is turned on in [Settings](../settings.md#advanced),
 
 | Key | What it does |
 |---|---|
-| <kbd>Ctrl</kbd>+<kbd>C</kbd> | Copies the files of the selected books. You can paste them in File Explorer. |
-| <kbd>Ctrl</kbd>+<kbd>X</kbd> | Cuts the files of the selected books. When you paste them in File Explorer, the files are moved. |
+| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd> | Copies the files of the selected books. You can paste them in File Explorer. |
+| <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd> | Cuts the files of the selected books. When you paste them in File Explorer, the files are moved. |
 
 If no book is selected while a reading list is shown, all the books in that list are used.
 
 :::caution
-If you cut with <kbd>Ctrl</kbd>+<kbd>X</kbd> and paste, the files are moved out of the shelf folder.
+If you cut with <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd> and paste in File Explorer, the files are moved out of the shelf folder.
 Moved files are shown as "Not on this shelf" on the original shelf.
 :::

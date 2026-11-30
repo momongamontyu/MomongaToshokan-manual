@@ -33,6 +33,7 @@ Ratings and labels can be used to [filter](./search.md#filter) books.
 | Button | Details |
 |---|---|
 | Read | Reads the book in the Viewer. |
+| Favorites | Adds the book to [Favorites](./selections.md#favorites), or removes it. The heart is filled while the book is in Favorites. |
 | Save to reading list | Adds the book to a [reading list](./selections.md). You can also make a new list. |
 | Show in Explorer | Opens the folder that contains the book file. Shown only when "Explorer integration" is turned on in [Settings](../settings.md#advanced). |
 
