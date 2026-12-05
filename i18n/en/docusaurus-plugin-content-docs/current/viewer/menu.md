@@ -16,6 +16,7 @@ Click outside the menu to close it.
 |---|---|
 | Color label | Adds a label to the book. |
 | Rating | Rates the book from ★1 to ★5. |
+| Heart | Adds the book to or removes it from [Favorites](../catalog/selections.md#favorites). The heart is filled while the book is in Favorites. |
 | Set cover | Chooses the cover shown in the list ([Set cover](./cover.md)). |
 | Image effect | Adjusts how images look (see the table below). |
 | Gear | Opens the [Settings](../settings.md). |

@@ -23,5 +23,5 @@ When you open a file directly, the app runs in a "Viewer only" mode that doesn't
 - Your reading position is not saved.
 - Bookmarks work only until you close that window.
 - Settings you change go back when you close the window.
-- Label, rating, and Set cover are not shown in the menu.
+- Label, rating, Favorites, and Set cover are not shown in the menu.
 - The button at the top left is "Close" instead of "Back to Catalog".

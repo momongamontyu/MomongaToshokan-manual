@@ -17,6 +17,7 @@ Reading lists are made per shelf.
 and you can't rename it, move it, or delete it.
 
 To add a book, right-click it and choose "**Add to favorites**", or click "**Favorites**" (the heart) in the [book details](./book-info.md).
+While reading, you can also use the heart in the [Viewer menu](../viewer/menu.md).
 Click it again to remove the book. You can reorder and remove books in Favorites just like in any other reading list.
 
 ## Make a list
