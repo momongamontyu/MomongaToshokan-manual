@@ -32,10 +32,6 @@ To change an item's value:
 3. Press <kbd>Enter</kbd> again to change the value. Use <kbd>←</kbd> <kbd>→</kbd> for sliders and <kbd>↑</kbd> <kbd>↓</kbd> for drop-down lists. In a text box, you can also just start typing.
 4. When you're done, press <kbd>Enter</kbd> or <kbd>Esc</kbd>.
 
-- Inside an item, <kbd>Enter</kbd> turns a check box on or off right away, and presses a button (such as "Reset to default").
-- Inside an item, <kbd>↑</kbd> <kbd>↓</kbd> move to the previous or next item.
-- Each press of <kbd>Esc</kbd> goes back one step (changing the value → inside the item → the item → close the settings).
-
 ## Library {/* #library */}
 
 | Item | Details | Default |
