@@ -23,7 +23,7 @@ The screen has three main parts.
 
 | Part | Details |
 |---|---|
-| ‹ Shelves | Goes back to the [Shelves screen](../shelves.md). |
+| ‹ Shelves | Goes back to the [Shelves screen](../shelves.md) (<kbd>Ctrl</kbd>+<kbd>W</kbd>). |
 | Shelf name and count | The name of the open shelf and its number of books. |
 | Grouping into boxes | Chooses how books are grouped together ([Boxes](#box)). |
 | Sort | Chooses the order of the books ([Sort order](#sort)). |
@@ -35,7 +35,8 @@ When the window is narrow, the search box and funnel button move above the book 
 
 ## Side panel (view modes) {/* #mode */}
 
-At the top of the side panel, you can choose the view mode from "**All / Author / Folder / Lists**".
+At the top of the side panel, you can choose the view mode from "**All / Lists / Author / Folder**".
+You can also switch them in this order with the <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> keys.
 
 ### All
 
@@ -48,6 +49,11 @@ The side panel shows "**New**" and "**History**".
 Click a book to select it in the book list. Double-click it to read it right away.
 Click a heading to collapse or expand New or History.
 
+### Lists
+
+Shows lists of books you made yourself (reading lists).
+See [Reading lists](./selections.md) for details.
+
 ### Author
 
 The side panel shows a list of authors. Choose an author to show only their books in the center.
@@ -58,11 +64,6 @@ Books with no known author are grouped under "Unknown".
 
 The side panel shows folders one level at a time. Choose a folder to show the books in it.
 Click the path shown at the top (the breadcrumb) to go back up a level.
-
-### Lists
-
-Shows lists of books you made yourself (reading lists).
-See [Reading lists](./selections.md) for details.
 
 :::tip
 Drag the border between the side panel and the book list to change the width of the side panel.

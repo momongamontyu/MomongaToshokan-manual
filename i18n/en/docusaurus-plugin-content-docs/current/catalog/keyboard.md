@@ -19,6 +19,9 @@ You can use the Catalog screen with just the keyboard.
 | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>F</kbd> | Moves to the search box (mode: "Filter search"). |
 | <kbd>F3</kbd> / <kbd>Shift</kbd>+<kbd>F3</kbd> | Moves to the next / previous match. |
 | <kbd>Esc</kbd> | Closes what's open, in this order: dialog → filter panel → selection. |
+| <kbd>Ctrl</kbd>+<kbd>W</kbd> | Goes back to the [Shelves screen](../shelves.md) (same as "‹ Shelves"). |
+| <kbd>Ctrl</kbd>+<kbd>,</kbd> | Opens [Settings](../settings.md). |
+| <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> | Switches the view mode to "All", "Lists", "Author", or "Folder" (see [View modes](./index.md#mode)). Works even when Japanese input is on. |
 | <kbd>F1</kbd> | Shows detailed information about the selected book. "Copy all" copies it. |
 | <kbd>F5</kbd> | Makes the cover images (thumbnails) for this shelf in advance (see [Make thumbnails in advance](../shelves.md#thumbnails)). |
 | <kbd>Ctrl</kbd>+<kbd>C</kbd> | Copies the selected books. You can paste them into a reading list (see [Copy or move between reading lists](./selections.md#clipboard)). |
@@ -27,6 +30,9 @@ You can use the Catalog screen with just the keyboard.
 | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> | Copies the file location of the selected books as text. |
 
 In the search box, <kbd>Enter</kbd>, <kbd>Tab</kbd>, and <kbd>Esc</kbd> take you back to the list (<kbd>Esc</kbd> does not clear the search words either).
+In the search box, <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> type letters as usual. <kbd>Ctrl</kbd>+<kbd>W</kbd> and <kbd>Ctrl</kbd>+<kbd>,</kbd> work in the search box too.
+
+While a dialog (Settings, book details, a confirmation, and so on) is open, the screen behind it does not react to keys or to the mouse "Back" and "Forward" buttons.
 
 ## Copying to File Explorer
 

@@ -77,6 +77,7 @@ You can only rearrange shelves within "Local" or within "Network".
 ### Change shelf settings
 
 **Right-click** a shelf, or **press and hold it and let go without dragging**, to open the shelf settings.
+With the keyboard, select a shelf and press <kbd>Shift</kbd>+<kbd>F10</kbd> or the Menu key.
 Changes take effect right away.
 
 <Screenshot id="shelf-settings" alt="Shelf settings" />
@@ -96,6 +97,18 @@ If you add the same folder again, everything comes back.
 
 However, if Cloud sync is on and you remove a network shelf, it is also removed from the list on your other PCs.
 :::
+
+## Keyboard controls {/* #keyboard */}
+
+| Key | What it does |
+|---|---|
+| <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> | Moves between "Continue reading" and the shelves. Collapsed groups are skipped. |
+| <kbd>Enter</kbd> | Opens the selected shelf or book. |
+| <kbd>Shift</kbd>+<kbd>F10</kbd> / Menu key | Opens the settings of the selected shelf. |
+| <kbd>Ctrl</kbd>+<kbd>,</kbd> | Opens [Settings](./settings.md). |
+| <kbd>F5</kbd> | Makes cover images in advance (see [Make thumbnails in advance](#thumbnails)). |
+
+When you come back from the Catalog screen, the first arrow key selects the shelf you had open.
 
 ## Local and network {/* #local-network */}
 

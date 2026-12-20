@@ -7,11 +7,34 @@ title: Settings
 
 Open the settings from "**Settings**" at the top right of the Shelves screen.
 You can also open them from the gear in the Viewer menu (only the items related to the Viewer are shown then).
+On the Shelves screen, the Catalog screen, and in the Viewer, <kbd>Ctrl</kbd>+<kbd>,</kbd> also opens them.
 
 <Screenshot id="settings" alt="The Settings screen" />
 
 - **There is no Save button.** Changes take effect right away.
 - Each item has a "**Reset to default**" button that puts it back the way it was at first.
+
+## Keyboard controls {/* #keyboard */}
+
+You can use the settings with just the keyboard.
+
+| Key | What it does |
+|---|---|
+| <kbd>Tab</kbd> / <kbd>Shift</kbd>+<kbd>Tab</kbd> | Moves in this order: "Close" button → tabs → items. |
+| <kbd>←</kbd> <kbd>→</kbd> | On the tabs, switches tabs. |
+| <kbd>Ctrl</kbd>+<kbd>Tab</kbd> / <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>Tab</kbd> | Switches tabs from anywhere. <kbd>Ctrl</kbd>+<kbd>PageDown</kbd> / <kbd>Ctrl</kbd>+<kbd>PageUp</kbd> do the same. |
+| <kbd>Esc</kbd> | Closes the settings. |
+
+To change an item's value:
+
+1. Choose an item with <kbd>↑</kbd> <kbd>↓</kbd>.
+2. Press <kbd>Enter</kbd> to go into the item. If the item has more than one control, move between them with <kbd>←</kbd> <kbd>→</kbd>.
+3. Press <kbd>Enter</kbd> again to change the value. Use <kbd>←</kbd> <kbd>→</kbd> for sliders and <kbd>↑</kbd> <kbd>↓</kbd> for drop-down lists. In a text box, you can also just start typing.
+4. When you're done, press <kbd>Enter</kbd> or <kbd>Esc</kbd>.
+
+- Inside an item, <kbd>Enter</kbd> turns a check box on or off right away, and presses a button (such as "Reset to default").
+- Inside an item, <kbd>↑</kbd> <kbd>↓</kbd> move to the previous or next item.
+- Each press of <kbd>Esc</kbd> goes back one step (changing the value → inside the item → the item → close the settings).
 
 ## Library {/* #library */}
 

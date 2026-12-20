@@ -12,7 +12,7 @@ You can change them under "Keys" in [Settings](../settings.md#keys).
 
 | Key / button | What it does |
 |---|---|
-| <kbd>Esc</kbd> | Close book |
+| <kbd>Esc</kbd> / <kbd>Ctrl</kbd>+<kbd>W</kbd> | Close book |
 | <kbd>←</kbd> / <kbd>→</kbd> | Turn the page in the direction of the arrow (follows the binding direction) |
 | <kbd>↓</kbd> / <kbd>Space</kbd> | Next (zigzag) |
 | <kbd>↑</kbd> / <kbd>Backspace</kbd> | Previous (zigzag) |
@@ -24,6 +24,7 @@ You can change them under "Keys" in [Settings](../settings.md#keys).
 | <kbd>P</kbd> | Show or hide the page list |
 | <kbd>B</kbd> | Add or remove a bookmark |
 | <kbd>M</kbd> | Open the menu |
+| <kbd>Ctrl</kbd>+<kbd>,</kbd> | Open [Settings](../settings.md) |
 | Right mouse button | Open the menu |
 | Middle mouse button | Show or hide the page list |
 | Mouse back / forward buttons | Previous / Next (zigzag) |

@@ -19,6 +19,9 @@ sidebar_position: 5
 | <kbd>Ctrl</kbd>＋<kbd>Shift</kbd>＋<kbd>F</kbd> | 検索欄に移動します（検索方法は「絞込み＋検索」）。 |
 | <kbd>F3</kbd> / <kbd>Shift</kbd>＋<kbd>F3</kbd> | 次 / 前の該当する本に移動します。 |
 | <kbd>Esc</kbd> | 開いている画面を閉じます。ダイアログ → 絞込みの欄 → 選択 の順に閉じます。 |
+| <kbd>Ctrl</kbd>＋<kbd>W</kbd> | [本棚管理画面](../shelves.md)に戻ります（「‹ 本棚」と同じです）。 |
+| <kbd>Ctrl</kbd>＋<kbd>,</kbd> | [設定](../settings.md)を開きます。 |
+| <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> | 表示モードを「全体」「選書」「著者」「フォルダ」に切り替えます（[表示モード](./index.md#mode)）。日本語入力がオンのときも使用することができます。 |
 | <kbd>F1</kbd> | 選択している本の詳しい情報を表示します。「すべてコピー」でコピーすることができます。 |
 | <kbd>F5</kbd> | この本棚の表紙の画像（サムネイル）をまとめて作成します（[サムネイルを先に作成しておく](../shelves.md#thumbnails)）。 |
 | <kbd>Ctrl</kbd>＋<kbd>C</kbd> | 選択している本をコピーします。選書リストに貼り付けることができます（[選書リストの間でコピー・移動する](./selections.md#clipboard)）。 |
@@ -26,7 +29,10 @@ sidebar_position: 5
 | <kbd>Ctrl</kbd>＋<kbd>V</kbd> | コピー・切り取りした本を、開いている選書リストに貼り付けます。 |
 | <kbd>Ctrl</kbd>＋<kbd>Shift</kbd>＋<kbd>C</kbd> | 選択している本のファイルの場所を、テキストとしてコピーします。 |
 
-検索欄にいるときは、<kbd>Enter</kbd> <kbd>Tab</kbd> <kbd>Esc</kbd> で一覧に戻ります（<kbd>Esc</kbd> を押しても検索語は消去されません）。
+検索欄にいるときは、<kbd>Enter</kbd> <kbd>Tab</kbd> <kbd>Esc</kbd> で一覧に戻ります（<kbd>Esc</kbd> を押しても検索語は消去されません）。  
+検索欄で <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> を押したときは、文字として入力されます。<kbd>Ctrl</kbd>＋<kbd>W</kbd> と <kbd>Ctrl</kbd>＋<kbd>,</kbd> は検索欄でも使用することができます。
+
+ダイアログ（設定・本の詳しい情報・確認など）を開いている間は、後ろの画面はキーやマウスの「戻る・進む」ボタンに反応しません。
 
 ## エクスプローラーへのコピー
 

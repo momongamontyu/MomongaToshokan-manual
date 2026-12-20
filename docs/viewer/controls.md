@@ -12,7 +12,7 @@ sidebar_position: 5
 
 | キー・ボタン | 動作 |
 |---|---|
-| <kbd>Esc</kbd> | 本を閉じる |
+| <kbd>Esc</kbd> / <kbd>Ctrl</kbd>＋<kbd>W</kbd> | 本を閉じる |
 | <kbd>←</kbd> / <kbd>→</kbd> | 矢印の方向にページをめくる（綴じ方向に合わせて動作します） |
 | <kbd>↓</kbd> / <kbd>Space</kbd> | 次へ（九十九折） |
 | <kbd>↑</kbd> / <kbd>Backspace</kbd> | 前へ（九十九折） |
@@ -24,6 +24,7 @@ sidebar_position: 5
 | <kbd>P</kbd> | ページリストの表示・非表示 |
 | <kbd>B</kbd> | 栞を挟む・外す |
 | <kbd>M</kbd> | メニューを開く |
+| <kbd>Ctrl</kbd>＋<kbd>,</kbd> | [設定](../settings.md)を開く |
 | マウスの右ボタン | メニューを開く |
 | マウスの中ボタン | ページリストの表示・非表示 |
 | マウスの戻る / 進むボタン | 前へ / 次へ（九十九折） |
