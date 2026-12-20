@@ -12,7 +12,7 @@ You can use the Catalog screen with just the keyboard.
 | <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> | Moves the focus frame in the list (book details don't open). In the side panel, <kbd>↑</kbd> <kbd>↓</kbd> move between rows. |
 | <kbd>Enter</kbd> | Selects the book with the focus frame. If it's already selected, starts reading it. |
 | <kbd>Space</kbd> | Adds the book with the focus frame to the multiple selection, or removes it. |
-| <kbd>Tab</kbd> | Moves between the side panel and the book list. |
+| <kbd>Tab</kbd> | Moves in this order: book list → menu bar → side panel. <kbd>Shift</kbd>+<kbd>Tab</kbd> goes the other way (from the book list to the side panel). |
 | <kbd>Backspace</kbd> | Leaves a box. In Folder view, goes up one folder. |
 | <kbd>PageUp</kbd> <kbd>PageDown</kbd> <kbd>Home</kbd> <kbd>End</kbd> | Scrolls the list. |
 | <kbd>Ctrl</kbd>+<kbd>F</kbd> | Moves to the search box (mode: "Search"). |
@@ -29,7 +29,8 @@ You can use the Catalog screen with just the keyboard.
 | <kbd>Ctrl</kbd>+<kbd>V</kbd> | Pastes the copied or cut books into the open reading list. |
 | <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>C</kbd> | Copies the file location of the selected books as text. |
 
-In the search box, <kbd>Enter</kbd>, <kbd>Tab</kbd>, and <kbd>Esc</kbd> take you back to the list (<kbd>Esc</kbd> does not clear the search words either).
+In the menu bar, <kbd>←</kbd> <kbd>→</kbd> move between controls and <kbd>Enter</kbd> presses one. When the filter bar is open, its controls are included too. On the search box, <kbd>Enter</kbd> starts typing.
+While typing in the search box, <kbd>Enter</kbd> and <kbd>Esc</kbd> take you back to the list (<kbd>Esc</kbd> does not clear the search words either).
 In the search box, <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> type letters as usual. <kbd>Ctrl</kbd>+<kbd>W</kbd> and <kbd>Ctrl</kbd>+<kbd>,</kbd> work in the search box too.
 
 While a dialog (Settings, book details, a confirmation, and so on) is open, the screen behind it does not react to keys or to the mouse "Back" and "Forward" buttons.

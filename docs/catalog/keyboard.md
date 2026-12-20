@@ -12,7 +12,7 @@ sidebar_position: 5
 | <kbd>←</kbd> <kbd>→</kbd> <kbd>↑</kbd> <kbd>↓</kbd> | 一覧の中で枠を移動します（本の詳細は開きません）。左側の欄では <kbd>↑</kbd> <kbd>↓</kbd> で行を移動します。 |
 | <kbd>Enter</kbd> | 枠のある本を選択します。選択している本なら読み始めます。 |
 | <kbd>Space</kbd> | 枠のある本を、複数選択に追加・解除します。 |
-| <kbd>Tab</kbd> | 左側の欄と中央の一覧を行き来します。 |
+| <kbd>Tab</kbd> | 中央の一覧 → メニューバー → 左側の欄 の順に移動します。<kbd>Shift</kbd>＋<kbd>Tab</kbd> は逆の順です（中央の一覧から左側の欄へ移動します）。 |
 | <kbd>Backspace</kbd> | ボックスから出ます。フォルダ表示では1つ上のフォルダに戻ります。 |
 | <kbd>PageUp</kbd> <kbd>PageDown</kbd> <kbd>Home</kbd> <kbd>End</kbd> | 一覧をスクロールします。 |
 | <kbd>Ctrl</kbd>＋<kbd>F</kbd> | 検索欄に移動します（検索方法は「検索」）。 |
@@ -29,7 +29,8 @@ sidebar_position: 5
 | <kbd>Ctrl</kbd>＋<kbd>V</kbd> | コピー・切り取りした本を、開いている選書リストに貼り付けます。 |
 | <kbd>Ctrl</kbd>＋<kbd>Shift</kbd>＋<kbd>C</kbd> | 選択している本のファイルの場所を、テキストとしてコピーします。 |
 
-検索欄にいるときは、<kbd>Enter</kbd> <kbd>Tab</kbd> <kbd>Esc</kbd> で一覧に戻ります（<kbd>Esc</kbd> を押しても検索語は消去されません）。  
+メニューバーでは、<kbd>←</kbd> <kbd>→</kbd> で部品を移動し、<kbd>Enter</kbd> で押します。絞込みの欄が開いているときは、その部品にも移動します。検索欄は <kbd>Enter</kbd> で入力を始めます。  
+検索欄で入力しているときは、<kbd>Enter</kbd> <kbd>Esc</kbd> で一覧に戻ります（<kbd>Esc</kbd> を押しても検索語は消去されません）。  
 検索欄で <kbd>A</kbd> <kbd>S</kbd> <kbd>D</kbd> <kbd>F</kbd> を押したときは、文字として入力されます。<kbd>Ctrl</kbd>＋<kbd>W</kbd> と <kbd>Ctrl</kbd>＋<kbd>,</kbd> は検索欄でも使用することができます。
 
 ダイアログ（設定・本の詳しい情報・確認など）を開いている間は、後ろの画面はキーやマウスの「戻る・進む」ボタンに反応しません。

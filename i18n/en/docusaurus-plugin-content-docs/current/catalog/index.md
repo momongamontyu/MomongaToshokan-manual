@@ -27,7 +27,7 @@ The screen has three main parts.
 | Shelf name and count | The name of the open shelf and its number of books. |
 | Grouping into boxes | Chooses how books are grouped together ([Boxes](#box)). |
 | Sort | Chooses the order of the books ([Sort order](#sort)). |
-| List / Small / Medium / Large | Chooses the size of the view ([View size](#size)). |
+| List / Cards | Switches how the list is shown ([View size](#size)). |
 | Search box | Finds books by file name ([Search and filter](./search.md)). |
 | Funnel button | Narrows down books by rating, label, and so on ([Search and filter](./search.md#filter)). |
 
@@ -73,9 +73,9 @@ Drag the border between the side panel and the book list to change the width of 
 
 ### View size {/* #size */}
 
-Switch the view with "**List / Small / Medium / Large**" in the menu bar.
+Switch the view with the "**List / Cards**" button in the menu bar. The button shows the icon of the current view.
 
-- **Small / Medium / Large**: A card view that lines up the covers. The book under the mouse pointer is shown a little larger.
+- **Cards**: A card view that lines up the covers. The book under the mouse pointer is shown a little larger.
 - **List**: A table showing the title, author, volume, issue date, rating, progress, size, and more.
 
 <Screenshot id="catalog-list" alt="List view" />
