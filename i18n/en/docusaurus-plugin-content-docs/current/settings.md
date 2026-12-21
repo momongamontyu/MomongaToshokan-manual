@@ -37,8 +37,8 @@ To change an item's value:
 | Item | Details | Default |
 |---|---|---|
 | Language | Choose from Auto (follow OS), 日本語 (Japanese), or English. It changes **the next time you start the app**. | Auto |
-| Theme | Choose from Follow system, Light, or Dark. The Viewer background is always black. | Follow system |
-| Card style | Choose how cards in the list look: Simple, Tarot (classic), Arcana (modern), or Trading card. | Simple |
+| Theme | Choose from Follow system, Light, or Dark. The Viewer background is always black. | Light |
+| Card style | Choose how cards in the list look: Simple, Tarot (classic), Arcana (modern), or Trading card. | Trading card |
 | Items in New / History | 0–30 books | 10 |
 | Days to count as new | 1–365 days | 30 |
 | Treat image folders as books | The starting value, when you add a shelf, for whether image folders are treated as books. | On |
@@ -105,9 +105,11 @@ An area set to "None" passes the click on to the next area.
 
 | Item | Details | Default |
 |---|---|---|
+| App version | Shows the version of Momonga Toshokan, the database version, and the sync file format. Please include these when you report a problem. | |
+| Cloud sync | Keeps your reading records the same on several PCs, using OneDrive ([Cloud sync](#sync)). | Off |
+| Sync files | Shows the state of each PC's file in the OneDrive sync folder (PC name, date, sync format, and OK / NG). Not shown when OneDrive is not found. | |
 | RAR / CBR support | Shows whether rar archives can be read ([If you can't read rar / cbr books](./faq.md#rar)). | |
 | Explorer integration | Enables "Show in Explorer" in the book details, and copying or cutting to File Explorer with <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>C</kbd> / <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>X</kbd>. | Off |
-| Cloud sync | Keeps your reading records the same on several PCs, using OneDrive ([Cloud sync](#sync)). | Off |
 | Write log to file | Records what the app does in a file. Used to investigate problems. Takes effect the next time you start the app. | Off |
 | Window position | Shows the window positions of the Library and the Viewer. | |
 
@@ -129,7 +131,7 @@ Roughly, this is what is synced.
 - Syncing happens automatically: when the app starts, when you close a book, and every so often.
 - Changes on another PC take as long to arrive as OneDrive takes to sync them.
 - The sync files are kept in the `MomongaToshokanSync` folder in your OneDrive. Don't touch the files inside it.
-- Keep Momonga Toshokan at the same version on the PCs you sync.
+- Keep Momonga Toshokan at the same version on the PCs you sync. A file from a PC with a different version shows "NG" in "Sync files" under Advanced, along with which PC needs updating.
 
 :::note[Removing a network shelf]
 If Cloud sync is on and you remove a network shelf, it is also removed from the list on your other PCs.
