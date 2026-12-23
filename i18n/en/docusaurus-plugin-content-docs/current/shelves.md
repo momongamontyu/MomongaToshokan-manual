@@ -73,7 +73,6 @@ Click a shelf tile to open the [Catalog screen](./catalog/index.md).
 
 With a mouse, **drag a shelf** to change the order.
 With touch, **press and hold a shelf, then drag it**.
-You can only rearrange shelves within "Local" or within "Network".
 
 ### Change shelf settings
 
