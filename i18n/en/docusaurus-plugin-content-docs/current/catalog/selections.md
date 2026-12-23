@@ -64,7 +64,7 @@ The book file, its rating, and so on are not deleted.
 
 ## Rename or delete a list
 
-In the side panel, click "**…**" at the right end of the list, or right-click the list.
+In the side panel, click "**…**" at the right end of the list.
 You can choose "**Rename**" or "**Delete this list**".
 
 To change the order of the lists, drag the handle at their left end (Favorites always stays at the top).

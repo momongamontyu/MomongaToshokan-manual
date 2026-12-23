@@ -76,7 +76,8 @@ You can only rearrange shelves within "Local" or within "Network".
 
 ### Change shelf settings
 
-**Right-click** a shelf, or **press and hold it and let go without dragging**, to open the shelf settings.
+Press the **gear** at the top right of a shelf to open the shelf settings.
+With a mouse, the gear appears when you point at the shelf. With touch, it stays visible after you touch the screen.
 With the keyboard, select a shelf and press <kbd>Shift</kbd>+<kbd>F10</kbd> or the Menu key.
 Changes take effect right away.
 
