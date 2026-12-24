@@ -135,6 +135,7 @@ Choose how to group them with "**Grouping into boxes**" in the menu bar (only av
 | Grouping | Details |
 |---|---|
 | No boxes | Shows all books without grouping. |
+| Box automatically | Groups series of three or more books by series, and the remaining books by author. Good for shelves with many kinds of books. |
 | Box by series | Groups books of the same series. |
 | Box by author | Groups books by the same author. |
 | Box by folder | Groups books in the same folder. |
