@@ -42,7 +42,7 @@ You can't redo the move from within the app.
 If you really need to, quit Momonga Toshokan, move the following file somewhere else, and start the app again.
 
 ```text
-%LOCALAPPDATA%\MomongaToshokan2\library.sqlite
+%LOCALAPPDATA%\Packages\Montyu.50264140CC57F_ft2s4hf8vhws4\LocalCache\Local\MomongaToshokan2\library.sqlite
 ```
 
 :::caution

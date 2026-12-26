@@ -42,7 +42,7 @@ title: 旧版からの引き継ぎ
 どうしてもやり直したいときは、ももんが図書館を終了して、次のファイルを別の場所に移動してから起動し直してください。
 
 ```text
-%LOCALAPPDATA%\MomongaToshokan2\library.sqlite
+%LOCALAPPDATA%\Packages\Montyu.50264140CC57F_ft2s4hf8vhws4\LocalCache\Local\MomongaToshokan2\library.sqlite
 ```
 
 :::caution

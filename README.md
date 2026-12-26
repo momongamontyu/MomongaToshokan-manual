@@ -31,4 +31,4 @@ npm start
 3. Settings > Pages の Source を「GitHub Actions」にする。
 4. Settings > Secrets and variables > Actions > Variables に `DEPLOY_PAGES` = `true` を追加する。
 
-公開先は https://montyu-dev.github.io/MomongaToshokan-manual/ です。
+公開先は https://momongamontyu.github.io/MomongaToshokan-manual/ です。

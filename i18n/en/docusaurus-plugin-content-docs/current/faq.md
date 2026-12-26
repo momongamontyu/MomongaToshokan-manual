@@ -14,13 +14,17 @@ If you can't read them, first look at "Advanced" → "RAR / CBR support" in [Set
 
 ### If it says "Unavailable"
 
-UnRAR.dll (`UnRAR64.dll`) is not in the same folder as the Momonga Toshokan program (`momonga-app.exe`).
+Momonga Toshokan's files may be damaged. Repair the app as follows.
 
-- **If you installed it with the installer**: Reinstall Momonga Toshokan.
-- **If you placed it without the installer**: When you move `momonga-app.exe` somewhere else,
-  move `UnRAR64.dll` and `UnRAR-license.txt` along with it.
+1. Open Windows Settings > Apps > Installed apps.
+2. Select "…" next to Momonga Toshokan, then "Advanced options".
+3. Select "**Repair**".
 
-UnRAR.dll placed anywhere else, such as `C:\Windows\System32`, is not used.
+:::caution
+"Reset" and uninstalling [delete all your data](#data), including shelves, ratings, and bookmarks.
+:::
+
+UnRAR.dll placed anywhere else is not used.
 
 ### If it says "Available"
 
@@ -30,7 +34,7 @@ the archive contains other archives. Extract the inner archives and read them in
 
 :::note[About UnRAR.dll]
 UnRAR.dll is freeware distributed by RARLAB, the developer of WinRAR.
-Its license is in `UnRAR-license.txt`, in the same folder as the program.
+Its license is in `UnRAR-license.txt`, which comes with Momonga Toshokan.
 :::
 
 ## Some books are shown as "Broken"
@@ -95,19 +99,28 @@ If you try to start a second one, the window that's already open comes to the fr
 
 ## Where is my data saved? {/* #data */}
 
-All of Momonga Toshokan's data is saved in the following places on your PC.
-None of it is sent over the internet.
+Momonga Toshokan's data is saved in the following folder on your PC.
+
+```text
+%LOCALAPPDATA%\Packages\Montyu.50264140CC57F_ft2s4hf8vhws4\LocalCache\Local\MomongaToshokan2
+```
+
 However, when [Cloud sync](./settings.md#sync) is on, files for syncing are placed in your OneDrive.
 
 | Data | Location |
 |---|---|
-| Shelves, book information, and settings | `%LOCALAPPDATA%\MomongaToshokan2\library.sqlite` |
-| Cover images (thumbnails) | `%LOCALAPPDATA%\MomongaToshokan2\Thumbnails\` |
-| Saved copies of shelf lists | `%LOCALAPPDATA%\MomongaToshokan2\ShelfCache\` |
-| Logs (only when turned on in Settings) | `%LOCALAPPDATA%\MomongaToshokan2\Logs\` |
+| Shelves, book information, and settings | `library.sqlite` in the folder above |
+| Cover images (thumbnails) | `Thumbnails` in the folder above |
+| Saved copies of shelf lists | `ShelfCache` in the folder above |
+| Logs (only when turned on in Settings) | `Logs` in the folder above |
 | Sync files (only when Cloud sync is on) | `%OneDrive%\MomongaToshokanSync\` |
 
 :::tip
-Type `%LOCALAPPDATA%` or `%OneDrive%` into the address bar of File Explorer to open that location.
+Paste the folder above or `%OneDrive%\MomongaToshokanSync` into the address bar of File Explorer to open it.
 It's fine to delete the cover image folder (the images are made again when needed, or you can [make them all at once](./shelves.md#thumbnails) with <kbd>F5</kbd>).
+:::
+
+:::caution[Uninstalling also deletes your data]
+Uninstalling Momonga Toshokan **deletes all of its data**, including shelves, ratings, bookmarks, and settings. This can't be undone.
+Your book files are not deleted. Sync files saved in OneDrive also remain.
 :::

@@ -18,11 +18,11 @@ const config: Config = {
     v4: true,
   },
 
-  url: 'https://montyu-dev.github.io',
+  url: 'https://momongamontyu.github.io',
   baseUrl: '/MomongaToshokan-manual/',
   trailingSlash: false,
 
-  organizationName: 'Montyu-dev',
+  organizationName: 'momongamontyu',
   projectName: 'MomongaToshokan-manual',
 
   // アプリ公開までは検索エンジンに載せない。公開時に false にする。
