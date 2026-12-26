@@ -27,7 +27,7 @@ When reporting a problem, it helps a lot if you include:
 - What you did, and what happened
 - The format of the book (zip / rar / pdf, etc.)
 
-:::tip About the log
+:::tip[About the log]
 If you turn on "Write log to file" in the [settings](/docs/settings#advanced) and restart the app, its activity is written to a log file.
 This helps us investigate problems. The log may contain file names of your books. Check its contents before posting it in Issues, and remove anything you don't want to make public.
 :::
