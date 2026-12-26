@@ -5,6 +5,6 @@ title: Release notes
 
 # Release notes
 
-## 0.1.0
+## 2.0.0
 
 - First public release.
