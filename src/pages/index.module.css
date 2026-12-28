@@ -17,6 +17,16 @@
   height: 160px;
 }
 
+.storeBadge {
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+
+.storeBadge img {
+  height: 64px;
+  vertical-align: middle;
+}
+
 .buttons {
   display: flex;
   flex-wrap: wrap;

@@ -5,6 +5,9 @@
   "homepage.tagline": {
     "message": "A comic viewer that helps you find a book quickly and start reading right away"
   },
+  "homepage.storeBadge": {
+    "message": "Download from the Microsoft Store"
+  },
   "homepage.getStarted": {
     "message": "Getting started"
   },

@@ -7,6 +7,9 @@ import type * as Preset from '@docusaurus/preset-classic';
 // タブの題名などに出るサイト名は翻訳ファイルで変えられないので、ここで言語ごとに切り替える。
 const isEn = process.env.DOCUSAURUS_CURRENT_LOCALE === 'en';
 
+// ストアの掲載ページ。トップページのバッジでも使う(customFields)。
+const storeUrl = 'https://apps.microsoft.com/detail/9P9TZM51FLZK';
+
 const config: Config = {
   title: isEn ? 'Momonga Toshokan' : 'ももんが図書館',
   tagline: isEn
@@ -25,9 +28,6 @@ const config: Config = {
   organizationName: 'momongamontyu',
   projectName: 'MomongaToshokan-manual',
 
-  // アプリ公開までは検索エンジンに載せない。公開時に false にする。
-  noIndex: true,
-
   onBrokenLinks: 'throw',
 
   i18n: {
@@ -38,6 +38,8 @@ const config: Config = {
       en: {label: 'English', htmlLang: 'en-US'},
     },
   },
+
+  customFields: {storeUrl},
 
   plugins: ['./plugins/screenshots.ts'],
 
@@ -75,12 +77,17 @@ const config: Config = {
           label: '説明書',
         },
         {to: '/support', label: 'サポート', position: 'left'},
+        {href: storeUrl, label: 'ダウンロード', position: 'left'},
         {type: 'localeDropdown', position: 'right'},
       ],
     },
     footer: {
       style: 'dark',
       links: [
+        {
+          title: 'アプリ',
+          items: [{label: 'ダウンロード（Microsoft Store）', href: storeUrl}],
+        },
         {
           title: '説明書',
           items: [

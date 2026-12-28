@@ -14,5 +14,9 @@
   "item.label.サポート": {
     "message": "Support",
     "description": "Navbar item with label サポート"
+  },
+  "item.label.ダウンロード": {
+    "message": "Download",
+    "description": "Navbar item with label ダウンロード"
   }
 }
