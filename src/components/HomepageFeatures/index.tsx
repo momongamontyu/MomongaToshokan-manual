@@ -54,7 +54,7 @@ const FeatureList: FeatureItem[] = [
     title: <Translate id="feature.safe.title">大切な本を傷つけない</Translate>,
     description: (
       <Translate id="feature.safe.description">
-        本のファイルは読むだけで、書き換えません。インターネットへの通信もしません。
+        本のファイルは読むだけで、書き換えません。
       </Translate>
     ),
   },

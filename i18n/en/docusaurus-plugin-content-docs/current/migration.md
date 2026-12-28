@@ -25,6 +25,15 @@ The order of your shelves in the old version is kept, following the order of the
 
 - Cover images (thumbnails): They are made again in a new format. The first time you open a shelf, it takes a little while. You can [make them all at once](./shelves.md#thumbnails) by pressing <kbd>F5</kbd> on the Shelves screen.
 
+:::note[If you kept the old version's data in the app's folder]
+If you used the old version with its xml files in the same folder as the app (exe), your data is not carried over automatically.
+Before you start the new app for the first time, copy `BookDB.xml`, `ShelvesV2.xml`, `History.xml`, and `Settings.xml` to the following folder. If the folder doesn't exist, create it.
+
+```text
+%APPDATA%\MomongaToshokan
+```
+:::
+
 ## Your old data stays as it is
 
 The app only reads the old version's data. It never changes or deletes it.

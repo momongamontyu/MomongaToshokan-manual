@@ -51,7 +51,7 @@
     "message": "Your files stay untouched"
   },
   "feature.safe.description": {
-    "message": "Book files are only read, never modified. The app never connects to the internet."
+    "message": "Book files are only read, never modified."
   },
   "screenshot.placeholder": {
     "message": "Screenshot coming soon: {alt} ({id})"
