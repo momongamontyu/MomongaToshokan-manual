@@ -8,6 +8,9 @@
   "homepage.storeBadge": {
     "message": "Download from the Microsoft Store"
   },
+  "homepage.movie": {
+    "message": "Video of the Momonga Toshokan app"
+  },
   "homepage.getStarted": {
     "message": "Getting started"
   },

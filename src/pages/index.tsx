@@ -1,4 +1,4 @@
-import type {ReactNode} from 'react';
+import {useEffect, useRef, type ReactNode} from 'react';
 import clsx from 'clsx';
 import Link from '@docusaurus/Link';
 import Translate, {translate} from '@docusaurus/Translate';
@@ -27,17 +27,50 @@ function StoreBadge() {
   );
 }
 
+// アプリの画面の動画。OS で「アニメーション効果」を切っている人には自動で再生せず、静止画と再生ボタンを出す。
+function TopMovie() {
+  const ref = useRef<HTMLVideoElement>(null);
+  useEffect(() => {
+    const video = ref.current;
+    if (!video) return;
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      video.controls = true;
+      return;
+    }
+    video.muted = true; // 音が出る扱いだと自動再生を止められる
+    video.play().catch(() => {
+      video.controls = true;
+    });
+  }, []);
+  return (
+    <video
+      ref={ref}
+      className={styles.movie}
+      width={1280}
+      height={720}
+      poster={useBaseUrl('/video/top_movie.webp')}
+      preload="none"
+      muted
+      loop
+      playsInline
+      aria-label={translate({id: 'homepage.movie', message: 'ももんが図書館の画面の動画'})}>
+      <source src={useBaseUrl('/video/top_movie.webm')} type="video/webm" />
+      <source src={useBaseUrl('/video/top_movie.mp4')} type="video/mp4" />
+    </video>
+  );
+}
+
 function HomepageHeader() {
   return (
     <header className={clsx('hero', styles.heroBanner)}>
       <div className="container">
-        <img className={styles.logo} src={useBaseUrl('/img/logo.png')} alt="" width={160} height={160} />
         <Heading as="h1" className="hero__title">
           <Translate id="homepage.title">ももんが図書館</Translate>
         </Heading>
         <p className="hero__subtitle">
           <Translate id="homepage.tagline">読みたい本をさっと探して、ぱっと読める漫画ビューア</Translate>
         </p>
+        <TopMovie />
         <StoreBadge />
         <div className={styles.buttons}>
           <Link className="button button--primary button--lg" to="/docs/getting-started">

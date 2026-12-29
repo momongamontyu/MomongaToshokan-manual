@@ -1,5 +1,5 @@
 .heroBanner {
-  padding: 4rem 0;
+  padding: 2rem 0 4rem;
   text-align: center;
   position: relative;
   overflow: hidden;
@@ -10,11 +10,14 @@
   background: linear-gradient(180deg, #2e2620 0%, var(--ifm-background-color) 100%);
 }
 
-.logo {
+.movie {
   display: block;
-  margin: 0 auto 1rem;
-  width: 160px;
-  height: 160px;
+  margin: 0 auto 1.5rem;
+  width: 100%;
+  max-width: 880px;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 12px 36px rgb(0 0 0 / 30%);
 }
 
 .storeBadge {
