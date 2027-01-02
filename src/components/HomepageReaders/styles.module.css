@@ -1,0 +1,51 @@
+.readers {
+  padding: 1rem 0 4rem;
+}
+
+.heading {
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  overflow: hidden;
+  border: 1px solid var(--ifm-color-emphasis-200);
+  border-radius: 6px;
+  background: var(--ifm-card-background-color);
+  box-shadow: var(--ifm-global-shadow-lw);
+}
+
+/* 本の帯 */
+.who {
+  margin: 0;
+  padding: 0.6rem 1.25rem;
+  background: var(--ifm-color-primary);
+  color: #fff;
+  font-size: 1rem;
+}
+
+[data-theme='dark'] .who {
+  color: #1c1917;
+}
+
+.catchphrase {
+  margin: 0;
+  padding: 1.25rem 1.25rem 0.5rem;
+  font-family: 'Yu Mincho', 'Hiragino Mincho ProN', Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: 700;
+  line-height: 1.5;
+  text-wrap: balance;
+  word-break: auto-phrase;
+}
+
+.text {
+  margin: 0;
+  padding: 0 1.25rem 1.5rem;
+}

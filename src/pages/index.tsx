@@ -5,7 +5,7 @@ import Translate, {translate} from '@docusaurus/Translate';
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import Layout from '@theme/Layout';
-import HomepageFeatures from '@site/src/components/HomepageFeatures';
+import HomepageReaders from '@site/src/components/HomepageReaders';
 import Heading from '@theme/Heading';
 import ThemedImage from '@theme/ThemedImage';
 
@@ -94,7 +94,7 @@ export default function Home(): ReactNode {
       })}>
       <HomepageHeader />
       <main>
-        <HomepageFeatures />
+        <HomepageReaders />
       </main>
     </Layout>
   );

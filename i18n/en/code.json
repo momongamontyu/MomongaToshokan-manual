@@ -20,41 +20,89 @@
   "homepage.description": {
     "message": "Momonga Toshokan is a Windows viewer for scanned comics and doujinshi archives, organized like books on a shelf."
   },
-  "feature.shelves.title": {
-    "message": "Organize with shelves"
+  "reader.heading": {
+    "message": "Who is it for?"
   },
-  "feature.shelves.description": {
-    "message": "Register folders as \"shelves\". With cloud sync, your reading records stay the same on all your PCs."
+  "reader.modern.who": {
+    "message": "Fans of modern design"
   },
-  "feature.guess.title": {
-    "message": "Sorted from file names"
+  "reader.modern.catch": {
+    "message": "Fluent design, with a playful twist."
   },
-  "feature.guess.description": {
-    "message": "Author, series, volume and issue date are read from file names, so books can be grouped by series or author."
+  "reader.modern.text": {
+    "message": "Four card styles, from simple to tarot to trading cards. Scrolling and page turns are tuned to the limit to feel smooth."
   },
-  "feature.search.title": {
-    "message": "Find books fast"
+  "reader.tablet.who": {
+    "message": "Tablet PC readers"
   },
-  "feature.search.description": {
-    "message": "Search that ignores hiragana/katakana differences, filters by rating, label and reading status, and your own reading lists."
+  "reader.tablet.catch": {
+    "message": "An endangered species? Not on our watch."
   },
-  "feature.viewer.title": {
-    "message": "Comfortable reading"
+  "reader.tablet.text": {
+    "message": "This app was born for tablet PCs and grew up with them. Tap to turn the page, pinch to zoom. Detach the keyboard and read on the sofa, or in bed."
   },
-  "feature.viewer.description": {
-    "message": "Switches between two-page spreads and single pages automatically, with smart zoom and zigzag paging through zoomed pages."
+  "reader.messy.who": {
+    "message": "People who never tidy up"
   },
-  "feature.controls.title": {
-    "message": "Your controls, your way"
+  "reader.messy.catch": {
+    "message": "Messy folders welcome."
   },
-  "feature.controls.description": {
-    "message": "Works with mouse, keyboard and touch. Keys and tap areas can be reassigned freely."
+  "reader.messy.text": {
+    "message": "Author, series and volume are read from the file names, and your books are lined up neatly. Just add a folder and leave the rest to the app. No cleaning required."
   },
-  "feature.safe.title": {
-    "message": "Your files stay untouched"
+  "reader.curator.who": {
+    "message": "People who love to organize"
   },
-  "feature.safe.description": {
-    "message": "Book files are only read, never modified."
+  "reader.curator.catch": {
+    "message": "A bookshelf is something you grow."
+  },
+  "reader.curator.text": {
+    "message": "Star ratings, labels in seven colors, and reading lists of your own. The more care you put in, the more it becomes yours. Move your files and the ratings and bookmarks follow automatically."
+  },
+  "reader.nas.who": {
+    "message": "People with books on a NAS"
+  },
+  "reader.nas.catch": {
+    "message": "To be continued, in the next room."
+  },
+  "reader.nas.text": {
+    "message": "Sync your NAS shelves and reading records across your PCs. Start a book on your desktop and continue on your laptop or tablet PC. (Syncing uses OneDrive.)"
+  },
+  "reader.huge.who": {
+    "message": "Owners of huge collections"
+  },
+  "reader.huge.catch": {
+    "message": "30,000 books? In a flash."
+  },
+  "reader.huge.text": {
+    "message": "Shelves with tens of thousands of books open quickly and scroll smoothly. Search and filters take you straight to the one you want. It stays fast, so go ahead and add more."
+  },
+  "reader.doujin.who": {
+    "message": "Doujinshi scanners"
+  },
+  "reader.doujin.catch": {
+    "message": "“C88” is all it takes to know when."
+  },
+  "reader.doujin.text": {
+    "message": "With a built-in calendar of doujinshi events, the app works out the year and season of a book from the event name and number in the file name. Put your favorites in a list and read them again and again."
+  },
+  "reader.unfinished.who": {
+    "message": "People with many half-read books"
+  },
+  "reader.unfinished.catch": {
+    "message": "Go ahead, forget your page."
+  },
+  "reader.unfinished.text": {
+    "message": "Start the app and pick up right where you left off. Finished? Go straight on to the next book. We take no responsibility for “just one more”."
+  },
+  "reader.careful.who": {
+    "message": "People who treasure their files"
+  },
+  "reader.careful.catch": {
+    "message": "It reads. It never rewrites."
+  },
+  "reader.careful.text": {
+    "message": "Momonga Toshokan is a read-only app. It never renames, deletes or modifies your book files. The collection you worked so hard to build stays exactly as it is."
   },
   "screenshot.placeholder": {
     "message": "Screenshot coming soon: {alt} ({id})"
